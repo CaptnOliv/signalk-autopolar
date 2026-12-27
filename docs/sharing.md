@@ -89,7 +89,6 @@ the polar for the same reason: every one of those impossible cells rested on
 one or two samples, while the body of the table — eight samples and up — was
 perfectly consistent.
 
-For now there is no frontend to download the built polars, because there is not
-enough polars shared (actually only mine as per September 2026), but as soon as
-it gets some polar to share, I will make the frontend so everyone can consult
-them!
+The pool is public: every polar received can be browsed, compared with another
+boat's and downloaded on [Sailpolars](https://sailpolars.quicky.app/), free and with no
+account.

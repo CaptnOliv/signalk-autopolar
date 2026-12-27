@@ -4,6 +4,8 @@ Learns your boat's polar on its own, by watching the way she is actually
 sailed. The more miles you put in, the better it gets — and you never have to
 sail a single test run.
 
+**[Browse the polars shared by other boats → sailpolars.quicky.app](https://sailpolars.quicky.app/)**
+
 ![The web app under way](docs/overview.png)
 
 ## Features
@@ -64,7 +66,8 @@ sail a single test run.
   hand-off](docs/polar-management.md)
 - 🔥 **Free, and the polar goes back into a shared pool** — automatically,
   every 500 points, no position ever collected, both speed readings and what
-  is needed to tell them apart. → [Sharing your polar](docs/sharing.md)
+  is needed to tell them apart. Browse, compare and download the pool on
+  [Sailpolars](https://sailpolars.quicky.app/) → [Sharing your polar](docs/sharing.md)
 - 🔥 **Tells you when it is stuck.** A ntfy alert if sailing goes on for 20 min
   with nothing kept, with the dominant rejection reasons. →
   [Idle alert](docs/idle-alert.md)
